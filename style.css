@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: "Tagesschrift", system-ui;
+}
+
+
+body{
+  background-image: url(../img/1weathercopy.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.card-style {
+  background: rgba(255, 255, 255, 0.2); /* transparent white */
+  backdrop-filter: blur(10px); /* makes background blur */
+  -webkit-backdrop-filter: blur(10px); /* for Safari */
+  border-radius: 15px;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.footer-transparent {
+  background-color: rgba(255, 255, 255, 0.2); /* semi-transparent white */
+  backdrop-filter: blur(10px); /* optional: glass effect */
+  -webkit-backdrop-filter: blur(10px);
+  color: #fff; /* text stays visible */
+}
+a {
+  color: inherit;              /* use parent text color */
+  text-decoration: none;       /* remove underline */
+}
